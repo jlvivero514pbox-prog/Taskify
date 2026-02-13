@@ -1,0 +1,122 @@
+body {
+    font-family: Arial;
+    background: #b8e3e9;
+    padding:100px;
+    transition:.3s;
+
+}
+
+h1 {
+    color: #4f7c82;
+}
+
+h5 {
+    color: #030505;
+}
+
+.controls button {
+    border-radius: 30px;
+}
+
+#addBtn {
+    background-color: #b8e3e9;
+    border-radius: 50px;
+}
+
+#deleteSelected {
+    background-color: #b8e3e9;
+
+}
+
+#sortAsc {
+    background-color: #b8e3e9;
+}
+
+#sortDesc {
+    background-color: #b8e3e9;
+}
+
+#resetOrder {
+    background-color: #b8e3e9;  
+}
+
+#themeBtn {
+    background-color: #b8e3e9;
+}
+
+.stats {
+    color: black;
+}
+
+#taskList {
+    border:2px solid #333;
+    padding:10px;
+    margin-top:15px;
+    border-radius:8px;
+    min-height:50px;
+}
+
+
+body.dark #taskList {
+    border:2px solid #030505;
+}
+
+
+body.dark {
+    background: #0c1f22;
+    color:white;
+}
+
+body.dark .app {
+    background: #b9bbbb;  
+    border: 3px solid #b8e3e9;
+}
+
+
+.app {
+    max-width:520px;
+    margin:auto;
+    background: white;  
+    padding: 25px;               
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);  
+    border: 3px solid #4f7c82;      
+    transition: .3s;
+}
+
+
+input {
+    padding:8px;
+    width:65%;
+}
+
+
+li {
+    list-style:none;
+    background:white;
+    margin:6px 0;
+    padding:8px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    cursor:pointer;
+    transition:.2s; 
+}
+
+body.dark li {
+    background: #457075;
+}
+
+
+li:hover {
+    transform:scale(1.02);
+}
+
+
+.selected {
+    background: #93b1b5;
+}
+
+.completed {
+    text-decoration:line-through;
+    opacity:.6;
+}

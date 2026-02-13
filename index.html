@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Taskify - Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <h1>Taskify</h1>
+
+    <!-- Add a Task -->
+    <input id="taskInput" placeholder="Enter task">
+    <button id="addBtn">➕</button>
+
+    <!-- Controls -->
+    <div class="controls">
+        <button id="deleteSelected">Delete Selected</button>
+        <button id="sortAsc">Sort⬆</button>
+        <button id="sortDesc">Sort⬇</button>
+        <button id="resetOrder">Reset</button>
+        <button id="themeBtn">Dark / Light Mode</button>
+    </div>
+
+    <!-- Task list -->
+    <ul id="taskList"></ul>
+
+    <!-- Counters -->
+    <div class="stats">
+        Total: <span id="total">0</span> |
+        Completed: <span id="completed">0</span> |
+        Deleted: <span id="deleted">0</span> |
+        Edited: <span id="edited">0</span>
+    </div>
+
+    <h5>John Larry Vivero BSIT2D</h5>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
